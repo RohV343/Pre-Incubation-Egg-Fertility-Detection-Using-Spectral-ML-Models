@@ -1,0 +1,15 @@
+
+.idea/
+
+
+.venv/
+
+egg_dataset/
+processed_dataset/
+
+*.pdf
+
+main.py
+
+__pycache__/
+*.pyc
